@@ -1,6 +1,6 @@
 import React from 'react'
-import Box from '@mui/material/Box/Box'
-import useTheme from '@mui/material/styles/useTheme';
+import Box from '@mui/material/Box'
+import { useTheme } from '@mui/material/styles';
 import GuessStatus from '../../utils/interfaces/guess';
 
 type Props = {

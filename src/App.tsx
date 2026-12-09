@@ -1,14 +1,14 @@
 import React from "react";
-import Button from "@mui/material/Button/Button";
-import useTheme from "@mui/material/styles/useTheme";
-import Box from "@mui/system/Box/Box";
+import Button from "@mui/material/Button";
+import { useTheme } from "@mui/material/styles";
+import Box from "@mui/material/Box";
 import GuessInput from "./components/low-level/GuessInput";
 import PixelatedImage from "./components/low-level/PixelatedImage";
 import GuessBoxes from "./components/mid-level/GuessBoxes";
 import TopBar from "./components/mid-level/TopBar";
 import GuessStatus from './utils/interfaces/guess';
 import Art from "./utils/interfaces/art";
-import Typography from "@mui/material/Typography/Typography";
+import Typography from "@mui/material/Typography";
 import ShareDialog from "./components/top-level/ShareDialog";
 import ArtworksList from './tmp/artworks.json'
 

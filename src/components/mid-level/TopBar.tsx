@@ -1,17 +1,18 @@
 import React from 'react'
-import ButtonGroup from '@mui/material/ButtonGroup/ButtonGroup'
+import ButtonGroup from '@mui/material/ButtonGroup'
 import Logo from '../low-level/Logo'
-import IconButton from '@mui/material/IconButton/IconButton'
-import Box from '@mui/material/Box/Box'
+import IconButton from '@mui/material/IconButton'
+import Box from '@mui/material/Box'
 import ColorModeContext from '../../utils/contexts/ColorModeContext'
-import useTheme from '@mui/material/styles/useTheme'
-import DarkMode from '@mui/icons-material/DarkMode'
-import LightMode from '@mui/icons-material/LightMode'
-import InfoOutlinedIcon from '@mui/icons-material/InfoOutlined';
-// import FavoriteIcon from '@mui/icons-material/Favorite';
-import FavoriteBorderIcon from '@mui/icons-material/FavoriteBorder';
-import HelpOutlineIcon from '@mui/icons-material/HelpOutline';
-import LeaderboardIcon from '@mui/icons-material/Leaderboard';
+import { useTheme } from '@mui/material/styles'
+import {
+    DarkMode,
+    LightMode,
+    InfoOutlined as InfoOutlinedIcon,
+    FavoriteBorder as FavoriteBorderIcon,
+    HelpOutline as HelpOutlineIcon,
+    Leaderboard as LeaderboardIcon,
+} from '@mui/icons-material'
 import { AppBar } from '@mui/material'
 
 type Props = {

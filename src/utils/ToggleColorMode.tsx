@@ -1,14 +1,11 @@
 import React from 'react'
 import App from '../App'
 import ColorModeContext from './contexts/ColorModeContext'
-import createTheme from '@mui/material/styles/createTheme'
-import CssBaseline from '@mui/material/CssBaseline/CssBaseline'
+import { createTheme, ThemeProvider } from '@mui/material/styles'
+import CssBaseline from '@mui/material/CssBaseline'
 import useMediaQuery from '@mui/material/useMediaQuery'
-import ThemeProvider from '@mui/material/styles/ThemeProvider'
 import { PaletteMode, ThemeOptions } from '@mui/material'
 import createPalette from '@mui/material/styles/createPalette'
-
-type Props = {}
 
 const nord = [
   // Polar Night
@@ -145,7 +142,7 @@ const getDesignTokens = (mode: PaletteMode): ThemeOptions => ({
   }
 })
 
-const ToggleColorMode = (props: Props) => {
+const ToggleColorMode = () => {
   const [mode, setMode] = React.useState<PaletteMode>(useMediaQuery('(prefers-color-scheme: dark)') ? 'dark' : 'light')
   const colorMode = React.useMemo(
     () => ({
