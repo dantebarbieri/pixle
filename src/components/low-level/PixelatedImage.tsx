@@ -1,8 +1,8 @@
 import React from 'react'
-import Box from '@mui/material/Box/Box'
-import useTheme from '@mui/material/styles/useTheme';
+import Box from '@mui/material/Box'
+import { useTheme } from '@mui/material/styles';
 import Art from '../../utils/interfaces/art';
-import CircularProgress from '@mui/material/CircularProgress/CircularProgress';
+import CircularProgress from '@mui/material/CircularProgress';
 import VerticalArtFrame from '../../assets/artFrame.jpg'
 import HorizontalArtFrame from '../../assets/artFrame-horizontal.jpg'
 // import { OverridableComponent } from '@mui/material/OverridableComponent';

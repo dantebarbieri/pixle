@@ -2,18 +2,18 @@
 import React from 'react'
 import Art from '../../utils/interfaces/art'
 import GuessStatus from '../../utils/interfaces/guess'
-import Dialog from '@mui/material/Dialog/Dialog'
-import DialogTitle from '@mui/material/DialogTitle/DialogTitle'
-import DialogContent from '@mui/material/DialogContent/DialogContent'
-import DialogActions from '@mui/material/DialogActions/DialogActions'
-import Button from '@mui/material/Button/Button'
+import Dialog from '@mui/material/Dialog'
+import DialogTitle from '@mui/material/DialogTitle'
+import DialogContent from '@mui/material/DialogContent'
+import DialogActions from '@mui/material/DialogActions'
+import Button from '@mui/material/Button'
 import GuessBoxes from '../mid-level/GuessBoxes'
 import { styled } from '@mui/material/styles';
 import IconButton from '@mui/material/IconButton';
-import CloseIcon from '@mui/icons-material/Close';
-import useTheme from '@mui/system/useTheme'
-import Snackbar from '@mui/material/Snackbar/Snackbar'
-import Alert from '@mui/material/Alert/Alert'
+import { Close as CloseIcon } from '@mui/icons-material';
+import { useTheme } from '@mui/material/styles'
+import Snackbar from '@mui/material/Snackbar'
+import Alert from '@mui/material/Alert'
 
 type Props = {
     open: boolean,

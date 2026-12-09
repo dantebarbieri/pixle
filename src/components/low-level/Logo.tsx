@@ -1,14 +1,12 @@
 import React from 'react'
-import {ReactComponent as PixleLogo} from '../../assets/pixle-square.svg'
-import Box from '@mui/system/Box/Box';
-import useTheme from '@mui/system/useTheme';
-import Typography from '@mui/material/Typography/Typography';
+import PixleLogo from '../../assets/pixle-square.svg?react'
+import Box from '@mui/material/Box';
+import { useTheme } from '@mui/material/styles';
+import Typography from '@mui/material/Typography';
 import border_white from '../../assets/logo-border-white.png'
 import border_black from '../../assets/logo-border.png'
 
-type Props = {}
-
-const Logo = (props: Props) => {
+const Logo = () => {
     const theme = useTheme();
 
     return (

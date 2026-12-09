@@ -1,46 +1,49 @@
-# Getting Started with Create React App
+# Pixle
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A Wordle-like game for guessing artwork from a pixelated rendering.
 
-## Available Scripts
+Play at <https://dantebarbieri.github.io/pixle/>.
 
-In the project directory, you can run:
+## Development
 
-### `npm start`
+Use Node.js 24 LTS (24.15.0 or newer; see `.nvmrc`) and npm.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+```sh
+npm ci
+npm start
+```
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+Open <http://localhost:3000/pixle/>. The app uses React, Material UI and Vite.
 
-### `npm test`
+## Checks and production builds
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```sh
+npm audit
+npm run lint
+npm test
+npm run build
+npx playwright install chromium
+npm run test:e2e
+```
 
-### `npm run build`
+`npm run test:watch` runs interactive tests. `npm run build` type-checks the
+project and writes the production site to `dist`. `npm run preview` serves that
+build at <http://localhost:4173/pixle/>.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+The browser smoke test serves the production build on port 4187 and checks the
+Pages base path, image canvas, SVG logo and a complete guessing round. It uses
+a local image fixture instead of depending on Wikimedia's uptime.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## GitHub Pages
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+The **Check and deploy Pixle** workflow runs the checks on pull requests and
+pushes to `main`. Successful builds of `main` deploy `dist` using the official
+GitHub Pages actions. Set **Settings > Pages > Source** to **GitHub Actions**.
+The workflow can also be run manually from the Actions tab.
 
-### `npm run eject`
+Vite's base URL is `/pixle/`; the HTML, bundled assets and public files retain
+that prefix. Deployment no longer uses the `gh-pages` npm package or a local
+`npm run deploy` command.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+Dependabot checks npm dependencies and GitHub Actions weekly, grouping compatible
+npm updates and security updates separately. Major upgrades remain separate PRs.

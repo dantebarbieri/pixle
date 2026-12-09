@@ -1,5 +1,5 @@
 import React from 'react'
-import Box from '@mui/material/Box/Box'
+import Box from '@mui/material/Box'
 import GuessStatus from '../../utils/interfaces/guess'
 import GuessIndicator from '../low-level/GuessIndicator'
 
